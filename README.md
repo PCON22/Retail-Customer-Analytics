@@ -1,7 +1,7 @@
 # Retail Customer Analytics & Churn Prediction
 
 ## 📖 Project Overview
-This project simulates the day-to-day work of a Data Analyst at a UK-based online retail company. Using the **Online Retail II dataset** (UCI Machine Learning Repository), I took over 1 million messy transactions from 2009–2011 and built a complete analytics pipeline.
+In this project, I simulated the day-to-day work of a Data Analyst at a UK-based online retail company. Using the Online Retail II dataset (UCI Machine Learning Repository), I took over 1 million messy transactions from 2009–2011 and built a complete analytics pipeline.
 
 **The Goal:** Answer 4 critical business questions:
 1. **Who are our best customers, and how do they behave?** (RFM Analysis & Segmentation)
@@ -27,7 +27,7 @@ This project simulates the day-to-day work of a Data Analyst at a UK-based onlin
 ### 1. Data Cleaning Impact
 [Data Cleaning Comparison](01_data_cleaning_comparison.png)
 **What it shows:** A comparison of the raw data (with guest shoppers) versus the cleaned data. 
-**Insight:** We removed ~X% of transactions (cancellations, negative quantities, zero-price errors) to ensure the analysis only reflects actual, completed sales. This establishes a trustworthy baseline for all subsequent analysis.
+**Insight:** I removed invalid transactions (cancellations, negative quantities, zero-price errors) to ensure the analysis only reflects actual, completed sales. This establishes a trustworthy baseline for all subsequent analysis.
 
 ### 2. Top 3 Products by Monthly Revenue
 [Monthly Revenue Top 3](02_monthly_revenue_top3_products.png)
@@ -47,12 +47,12 @@ This project simulates the day-to-day work of a Data Analyst at a UK-based onlin
 ### 5. RFM Customer Segments
 [RFM Segments](05_rfm_segments.png)
 **What it shows:** A bar chart classifying customers using **RFM Analysis** (Recency, Frequency, Monetary value).
-**Insight:** Customers are grouped into actionable segments like "Champions", "Loyal", and "At Risk". Marketing can target "At Risk" big spenders with win-back campaigns, while rewarding "Champions" with VIP perks.
+**Insight:** I grouped customers into actionable segments like "Champions", "Loyal", and "At Risk". Marketing can target "At Risk" big spenders with win-back campaigns, while rewarding "Champions" with VIP perks.
 
 ### 6. Customer Tenure Distribution
 [Tenure Distribution](06_tenure_distribution.png)
 **What it shows:** A histogram showing how long customers have been shopping with the company (in days).
-**Insight:** Shows the typical customer lifecycle. If the bulk of customers have a short tenure, it indicates a high churn rate or a recent surge in new acquisitions that need nurturing.
+**Insight:** This shows the typical customer lifecycle. If the bulk of customers have a short tenure, it indicates a high churn rate or a recent surge in new acquisitions that need nurturing.
 
 ### 7. Revenue vs. Tenure
 [Revenue vs Tenure](07_revenue_vs_tenure.png)
@@ -62,7 +62,7 @@ This project simulates the day-to-day work of a Data Analyst at a UK-based onlin
 ### 8. Churn Risk Analysis
 [Churn Risk](08_churn_risk.png)
 **What it shows:** A bar chart showing how many customers fall into "Active", "Low Risk", "Medium Risk", and "High Risk" churn categories based on days since last purchase.
-**Insight:** Quantifies exactly how many customers are slipping away, giving the marketing team a specific audience size for re-engagement campaigns.
+**Insight:** This quantifies exactly how many customers are slipping away, giving the marketing team a specific audience size for re-engagement campaigns.
 
 ### 9. Random Forest Feature Importance
 [Feature Importance](09_rf_feature_importance.png)
@@ -72,7 +72,7 @@ This project simulates the day-to-day work of a Data Analyst at a UK-based onlin
 ### 10. Customer Lifetime Value (CLV) Distribution
 [CLV Distribution](10_clv_distribution.png)
 **What it shows:** A histogram showing the predicted future value of every customer using the BG/NBD model.
-**Insight:** Helps the business determine how much they can afford to spend on customer acquisition. If a customer's predicted CLV is £500, spending £100 to acquire them is highly profitable.
+**Insight:** This helps the business determine how much they can afford to spend on customer acquisition. If a customer's predicted CLV is £500, spending £100 to acquire them is highly profitable.
 
 ### 11. Historical vs. Predicted CLV
 [Current Revenue vs CLV](11_current_revenue_vs_clv.png)
